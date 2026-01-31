@@ -1,4 +1,4 @@
-'''# Welcome to the bingx-php Wiki!
+# Welcome to the bingx-php Wiki!
 
 `bingx-php` is a powerful and comprehensive PHP SDK for the BingX API, designed for both USDT-M and Coin-M Perpetual Futures. It offers a modern, developer-friendly interface for building sophisticated trading bots, analytics tools, and other applications that integrate with the BingX exchange.
 
