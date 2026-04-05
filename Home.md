@@ -20,7 +20,7 @@ We've been busy! Version 2.0 brings **API v3 support** with features that used t
 ## 📚 Find What You Need
 
 ### Just Getting Started?
-- [Installation Guide](Installation-Guide)
+- [Installation Guide](Installation)
 - [Quick Start](Quick-Start)
 - [Configuration](Configuration)
 - [Authentication](Authentication)
