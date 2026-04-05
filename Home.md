@@ -23,7 +23,6 @@ We've been busy! Version 2.0 brings **API v3 support** with features that used t
 - [Installation Guide](Installation)
 - [Quick Start](Quick-Start)
 - [Configuration](Configuration)
-- [Authentication](Authentication)
 
 ### The Essentials
 - [Market Service](Market-Service) — Prices, candles, depth — everything the market tells you
