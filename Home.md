@@ -20,36 +20,36 @@ We've been busy! Version 2.0 brings **API v3 support** with features that used t
 ## 📚 Find What You Need
 
 ### Just Getting Started?
-- [Installation Guide](Installation-Guide.md)
-- [Quick Start](Quick-Start.md)
-- [Configuration](Configuration.md)
-- [Authentication](Authentication.md)
+- [Installation Guide](Installation-Guide)
+- [Quick Start](Quick-Start)
+- [Configuration](Configuration)
+- [Authentication](Authentication)
 
 ### The Essentials
-- [Market Service](Market-Service.md) — Prices, candles, depth — everything the market tells you
-- [Account Service](Account-Service.md) — Your money, your positions, your leverage
-- [Trade Service](Trade-Service.md) — The fun part: actually trading
-- [Wallet Service](Wallet-Service.md) — Moving money around
+- [Market Service](Market-Service) — Prices, candles, depth — everything the market tells you
+- [Account Service](Account-Service) — Your money, your positions, your leverage
+- [Trade Service](Trade-Service) — The fun part: actually trading
+- [Wallet Service](Wallet-Service) — Moving money around
 
 ### The New Hotness ⭐
-- [API v3 Overview](API-v3-Features.md) — Why you should care about v3
-- [TWAP Service](TWAP-Service.md) — Trade like the institutions do
-- [Advanced Order Types](Advanced-Order-Types.md) — Trailing stops that actually work
-- [Multi-Assets Margin](Multi-Assets-Margin.md) — Use everything you've got
-- [Risk Management](Risk-Management.md) — Stay in the game longer
+- [API v3 Overview](API-v3-Features) — Why you should care about v3
+- [TWAP Service](TWAP-Service) — Trade like the institutions do
+- [Advanced Order Types](Advanced-Order-Types) — Trailing stops that actually work
+- [Multi-Assets Margin](Multi-Assets-Margin) — Use everything you've got
+- [Risk Management](Risk-Management) — Stay in the game longer
 
 ### Level Up
-- [OrderBuilder](OrderBuilder.md) — Build orders like poetry
-- [WebSocket Streaming](WebSocket.md) — Real-time everything
-- [Coin-M Futures](Coin-M-Futures.md) — Trade with crypto, not USDT
-- [Copy Trading](Copy-Trading.md) — Let the pros do the work
-- [Sub-Accounts](Sub-Accounts.md) — Manage multiple accounts like a boss
+- [OrderBuilder](OrderBuilder) — Build orders like poetry
+- [WebSocket Streaming](WebSocket) — Real-time everything
+- [Coin-M Futures](Coin-M-Futures) — Trade with crypto, not USDT
+- [Copy Trading](Copy-Trading) — Let the pros do the work
+- [Sub-Accounts](Sub-Accounts) — Manage multiple accounts like a boss
 
 ### When Things Go Wrong (or Right)
-- [Migration from v1 to v2](Migration-Guide.md) — Upgrading? We've got you.
-- [Error Handling](Error-Handling.md) — What went wrong and how to fix it
-- [FAQ](FAQ.md) — Questions everyone asks
-- [Examples](Examples.md) — Copy-paste your way to success
+- [Migration from v1 to v2](Migration-Guide) — Upgrading? We've got you.
+- [Error Handling](Error-Handling) — What went wrong and how to fix it
+- [FAQ](FAQ) — Questions everyone asks
+- [Examples](Examples) — Copy-paste your way to success
 
 ## 💡 See It In Action
 
