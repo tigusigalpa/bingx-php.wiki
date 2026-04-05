@@ -1,28 +1,121 @@
-# Welcome to the bingx-php Wiki!
+# BingX PHP SDK Wiki
 
-`bingx-php` is a powerful and comprehensive PHP SDK for the BingX API, designed for both USDT-M and Coin-M Perpetual Futures. It offers a modern, developer-friendly interface for building sophisticated trading bots, analytics tools, and other applications that integrate with the BingX exchange.
+Hey there, trader! 👋
 
-This Wiki provides detailed documentation to help you get the most out of the library. Whether you're a seasoned algorithmic trader or just getting started, you'll find everything you need to know right here.
+You've found the complete guide to the BingX PHP SDK. Whether you're automating your first trade or building a sophisticated trading system, you're in the right place.
 
-## Key Features
+This library is your bridge to BingX — clean, powerful, and Laravel-friendly. Let's get you making money.
 
-*   **Complete API Coverage**: Implements over 220 methods, covering the entire BingX V2 Swap API for both USDT-M and Coin-M futures.
-*   **Modular Architecture**: The SDK is organized into logical services (`Market`, `Account`, `Trade`, etc.), making it easy to navigate and use.
-*   **Laravel Integration**: Offers first-class support for Laravel (versions 8-12), including auto-discovery, a facade, and a configurable service provider.
-*   **Fluent Order Builder**: A powerful and intuitive `OrderBuilder` for creating complex orders with ease.
-*   **Advanced Error Handling**: Includes custom exceptions for different types of API errors, allowing for robust error handling.
-*   **WebSocket Support**: Provides real-time data streaming for market data and account updates.
-*   **Security**: Ensures all requests are securely signed with HMAC-SHA256, with support for timestamp validation and replay attack protection.
+## 🚀 What's New in v2.0
 
-## Navigation
+We've been busy! Version 2.0 brings **API v3 support** with features that used to be reserved for the big players:
 
-To get started, please use the navigation links on the right sidebar or the links below:
+- **TWAP Orders** — Buy 10 BTC without moving the market? Now you can.
+- **Trailing Stops** — Lock in profits while letting winners run. Finally!
+- **Multi-Assets Margin** — Your whole portfolio works for you, not just USDT.
+- **Position Risk Monitoring** — Know your liquidation price *before* it's too late.
+- **One-Click Reversal** — Market flipped? Flip with it. Instantly.
+- **Enhanced Market Data** — See what the pros see: OI, funding, best bid/ask.
 
-*   **[Installation](https://github.com/tigusigalpa/bingx-php/wiki/Installation)**: Learn how to install the package.
-*   **[Configuration](https://github.com/tigusigalpa/bingx-php/wiki/Configuration)**: Configure the SDK for standalone PHP or Laravel.
-*   **[Quick Start](https://github.com/tigusigalpa/bingx-php/wiki/Quick-Start)**: A step-by-step guide to making your first API call.
-*   **[API Reference](https://github.com/tigusigalpa/bingx-php/wiki/API-Reference)**: Detailed documentation for all available services and methods.
-*   **[Order Builder](https://github.com/tigusigalpa/bingx-php/wiki/Order-Builder)**: Learn how to use the fluent interface for creating orders.
-*   **[WebSocket API](https://github.com/tigusigalpa/bingx-php/wiki/WebSocket-API)**: A guide to subscribing to real-time data streams.
-*   **[Error Handling](https://github.com/tigusigalpa/bingx-php/wiki/Error-Handling)**: Understand how to handle API errors and exceptions.
-'''
+## 📚 Find What You Need
+
+### Just Getting Started?
+- [Installation Guide](Installation-Guide.md)
+- [Quick Start](Quick-Start.md)
+- [Configuration](Configuration.md)
+- [Authentication](Authentication.md)
+
+### The Essentials
+- [Market Service](Market-Service.md) — Prices, candles, depth — everything the market tells you
+- [Account Service](Account-Service.md) — Your money, your positions, your leverage
+- [Trade Service](Trade-Service.md) — The fun part: actually trading
+- [Wallet Service](Wallet-Service.md) — Moving money around
+
+### The New Hotness ⭐
+- [API v3 Overview](API-v3-Features.md) — Why you should care about v3
+- [TWAP Service](TWAP-Service.md) — Trade like the institutions do
+- [Advanced Order Types](Advanced-Order-Types.md) — Trailing stops that actually work
+- [Multi-Assets Margin](Multi-Assets-Margin.md) — Use everything you've got
+- [Risk Management](Risk-Management.md) — Stay in the game longer
+
+### Level Up
+- [OrderBuilder](OrderBuilder.md) — Build orders like poetry
+- [WebSocket Streaming](WebSocket.md) — Real-time everything
+- [Coin-M Futures](Coin-M-Futures.md) — Trade with crypto, not USDT
+- [Copy Trading](Copy-Trading.md) — Let the pros do the work
+- [Sub-Accounts](Sub-Accounts.md) — Manage multiple accounts like a boss
+
+### When Things Go Wrong (or Right)
+- [Migration from v1 to v2](Migration-Guide.md) — Upgrading? We've got you.
+- [Error Handling](Error-Handling.md) — What went wrong and how to fix it
+- [FAQ](FAQ.md) — Questions everyone asks
+- [Examples](Examples.md) — Copy-paste your way to success
+
+## 💡 See It In Action
+
+### What's Bitcoin doing?
+```php
+$price = Bingx::market()->getLatestPrice('BTC-USDT');
+echo "BTC: {$price['price']}";
+```
+
+### Let's make some money
+```php
+$order = Bingx::trade()->order()
+    ->futures()
+    ->symbol('BTC-USDT')
+    ->buy()
+    ->long()
+    ->type('LIMIT')
+    ->margin(100)
+    ->price(50000)
+    ->leverage(10)
+    ->execute();
+```
+
+### Buy big without moving the market
+```php
+$twap = Bingx::twap()->buy(
+    symbol: 'BTC-USDT',
+    quantity: 10.0,
+    duration: 3600,  // 1 hour
+    positionSide: 'LONG'
+);
+```
+
+### Am I about to get liquidated?
+```php
+$risk = Bingx::account()->getPositionRisk('BTC-USDT');
+echo "Liquidation: {$risk['liquidationPrice']}\n";
+echo "Margin Ratio: {$risk['marginRatio']}\n";
+```
+
+## 🔗 Useful Links
+
+- [GitHub Repository](https://github.com/tigusigalpa/bingx-php)
+- [BingX API Documentation](https://bingx-api.github.io/docs-v3/)
+- [Report Issues](https://github.com/tigusigalpa/bingx-php/issues)
+- [Changelog](https://github.com/tigusigalpa/bingx-php/blob/main/CHANGELOG.md)
+
+## 📞 Stuck? We've Got You
+
+1. **Search this Wiki first** — Seriously, most answers are here
+2. **Check GitHub Issues** — You're probably not the first
+3. **Start a Discussion** — The community is friendly
+4. **Found a bug?** — Tell us! We fix things fast
+
+## 🤝 Want to Help?
+
+We love contributions! Seriously. Whether you:
+- Found a bug and fixed it
+- Built something cool
+- Made the docs clearer
+- Wrote an example that helped you
+
+...we want to see it! Check the [Contributing Guide](Contributing.md) and join the party.
+
+---
+
+**Now go make some trades! 🚀**
+
+*P.S. — Remember: the market doesn't care about your feelings. Use stop-losses.*
