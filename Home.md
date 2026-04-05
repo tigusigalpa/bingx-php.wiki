@@ -38,11 +38,11 @@ We've been busy! Version 2.0 brings **API v3 support** with features that used t
 - [Risk Management](Risk-Management) — Stay in the game longer
 
 ### Level Up
-- [OrderBuilder](OrderBuilder) — Build orders like poetry
-- [WebSocket Streaming](WebSocket) — Real-time everything
-- [Coin-M Futures](Coin-M-Futures) — Trade with crypto, not USDT
-- [Copy Trading](Copy-Trading) — Let the pros do the work
-- [Sub-Accounts](Sub-Accounts) — Manage multiple accounts like a boss
+- `OrderBuilder` — Build orders like poetry
+- `WebSocket Streaming` — Real-time everything
+- `Coin-M Futures` — Trade with crypto, not USDT
+- `Copy Trading` — Let the pros do the work
+- `Sub-Accounts` — Manage multiple accounts like a boss
 
 ### When Things Go Wrong (or Right)
 - [Migration from v1 to v2](Migration-Guide) — Upgrading? We've got you.
